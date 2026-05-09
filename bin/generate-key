@@ -1,0 +1,4 @@
+#!/usr/bin/env python3
+from py_utils.generate_key import main
+if __name__ == "__main__":
+    main()

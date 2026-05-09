@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py-utils"
+version = "0.1.0"
+authors = [
+  { name="Matt", email="matt@example.com" },
+]
+description = "A collection of command-line utilities in Python."
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["cli", "utilities"]
+
+[project.scripts]
+ipv6-iid = "py_utils.ipv6:main"
